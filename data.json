@@ -121,7 +121,7 @@
       "jira_key": "CO-6311",
       "jira_status": "Backlog",
       "jira_category": "new",
-      "jira_overdue": false
+      "jira_overdue": true
     },
     {
       "name": "Hypercare",
@@ -195,7 +195,7 @@
       "jira_key": "CO-6315",
       "jira_status": "Backlog",
       "jira_category": "new",
-      "jira_overdue": false
+      "jira_overdue": true
     },
     {
       "name": "Phase C \u00b7 General Self-Test",
@@ -208,7 +208,7 @@
       "jira_key": "CO-6316",
       "jira_status": "Backlog",
       "jira_category": "new",
-      "jira_overdue": false
+      "jira_overdue": true
     }
   ],
   "comms": [
@@ -358,5 +358,5 @@
     "key": "CO-6295",
     "url": "https://czi.atlassian.net/browse/CO-6295"
   },
-  "synced_at": "2026-12-04"
+  "synced_at": "2026-12-05"
 }
