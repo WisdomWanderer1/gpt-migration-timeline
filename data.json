@@ -76,10 +76,7 @@
       "end": "Oct 9",
       "desc": "Export inventory, impact analysis, tiering, initial awareness message",
       "range": "Sep 28\u2013Oct 9",
-      "jira_key": "CO-6306",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6306"
     },
     {
       "name": "Config & Readiness",
@@ -90,10 +87,7 @@
       "end": "Oct 23",
       "desc": "Enable plugins/permissions, pilot migration, finalize guides, launch comms",
       "range": "Oct 12\u2013Oct 23",
-      "jira_key": "CO-6308",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6308"
     },
     {
       "name": "Migration Execution",
@@ -104,10 +98,7 @@
       "end": "Nov 20",
       "desc": "Tier 1 hands-on support, Tier 2 self-serve, orphaned GPTs, custom action reviews",
       "range": "Oct 19\u2013Nov 20",
-      "jira_key": "CO-6309",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6309"
     },
     {
       "name": "Validation & Close-Out",
@@ -118,10 +109,7 @@
       "end": "Dec 4",
       "desc": "Owners validate plugins, confirm access, final reminders",
       "range": "Nov 30\u2013Dec 4",
-      "jira_key": "CO-6311",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6311"
     },
     {
       "name": "Hypercare",
@@ -132,10 +120,7 @@
       "end": "Dec 18",
       "desc": "Support users who find gaps, resolve remaining issues",
       "range": "Dec 11\u2013Dec 18",
-      "jira_key": "CO-6313",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6313"
     }
   ],
   "milestones": [
@@ -144,30 +129,21 @@
       "left": 15.294,
       "date": "Oct 9",
       "desc": "Review findings, resolve open questions, confirm plugin permissions & retirement date",
-      "jira_key": "CO-6307",
-      "jira_status": "To Do",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6307"
     },
     {
       "name": "Creation Cutoff",
       "left": 35.294,
       "date": "Oct 26",
       "desc": "New GPT creation ends; remaining drafts must already be published",
-      "jira_key": "CO-6310",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6310"
     },
     {
       "name": "Retirement",
       "left": 89.412,
       "date": "Dec 11",
       "desc": "OpenAI retires custom GPTs workspace-wide",
-      "jira_key": "CO-6312",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6312"
     }
   ],
   "testing": [
@@ -179,10 +155,7 @@
       "start": "Oct 12",
       "end": "Oct 21",
       "desc": "Migrate representative GPTs (knowledge file, connected app, custom action)",
-      "jira_key": "CO-6314",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6314"
     },
     {
       "name": "Phase B \u00b7 Tier 1 Critical",
@@ -192,10 +165,7 @@
       "start": "Oct 19",
       "end": "Dec 4",
       "desc": "Hands-on migration + validation with primary users, due Dec 4",
-      "jira_key": "CO-6315",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6315"
     },
     {
       "name": "Phase C \u00b7 General Self-Test",
@@ -205,10 +175,7 @@
       "start": "Oct 22",
       "end": "Dec 4",
       "desc": "Owner checklist + office hours, due Dec 4",
-      "jira_key": "CO-6316",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_key": "CO-6316"
     }
   ],
   "comms": [
@@ -219,10 +186,7 @@
       "message": "What's changing, key dates, publish drafts before Oct 26",
       "cls": "aud-owners",
       "jira_key": "CO-6296",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6296",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6296"
     },
     {
       "left": 18.824,
@@ -231,10 +195,7 @@
       "message": "Inactive \u2014 will retire unless you respond by Nov 6",
       "cls": "aud-tier3",
       "jira_key": "CO-6297",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6297",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6297"
     },
     {
       "left": 27.059,
@@ -243,10 +204,7 @@
       "message": "Direct outreach to schedule migration support",
       "cls": "aud-tier1",
       "jira_key": "CO-6298",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6298",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6298"
     },
     {
       "left": 30.588,
@@ -255,10 +213,7 @@
       "message": "Migration guide + office hours live; cutoff is Monday",
       "cls": "aud-owners",
       "jira_key": "CO-6299",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6299",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6299"
     },
     {
       "left": 40.0,
@@ -267,10 +222,7 @@
       "message": "Migrate-or-retire decisions due Nov 6",
       "cls": "aud-owners",
       "jira_key": "CO-6300",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6300",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6300"
     },
     {
       "left": 43.529,
@@ -279,10 +231,7 @@
       "message": "How replacement plugins work and how to install them",
       "cls": "aud-all",
       "jira_key": "CO-6301",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6301",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6301"
     },
     {
       "left": 51.765,
@@ -291,10 +240,7 @@
       "message": "Reminder: migrations due Nov 20, support offer",
       "cls": "aud-nudge",
       "jira_key": "CO-6302",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6302",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6302"
     },
     {
       "left": 76.471,
@@ -303,10 +249,7 @@
       "message": "Final call: validate and re-share by Dec 4",
       "cls": "aud-owners",
       "jira_key": "CO-6303",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6303",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6303"
     },
     {
       "left": 84.706,
@@ -315,10 +258,7 @@
       "message": "Retirement this week, where to get help",
       "cls": "aud-all",
       "jira_key": "CO-6304",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6304",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6304"
     },
     {
       "left": 89.412,
@@ -327,10 +267,7 @@
       "message": "GPTs retired, hypercare support details",
       "cls": "aud-all",
       "jira_key": "CO-6305",
-      "jira_url": "https://czi.atlassian.net/browse/CO-6305",
-      "jira_status": "Backlog",
-      "jira_category": "new",
-      "jira_overdue": true
+      "jira_url": "https://czi.atlassian.net/browse/CO-6305"
     }
   ],
   "office_hours": {
@@ -358,5 +295,5 @@
     "key": "CO-6295",
     "url": "https://czi.atlassian.net/browse/CO-6295"
   },
-  "synced_at": "2026-12-31"
+  "synced_at": "2027-01-01"
 }
